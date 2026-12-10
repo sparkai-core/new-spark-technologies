@@ -43,3 +43,6 @@ next-env.d.ts
 __pycache__/
 *.py[cod]
 config.bat
+
+# restored after malware cleanup
+.env*
