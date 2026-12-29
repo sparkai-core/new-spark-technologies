@@ -678,7 +678,7 @@ export const team = {
     },
     {
       name: "Haris Javed",
-      role: "General Manager / Head of Projects",
+      role: "General Manager",
       bio: "Runs day-to-day operations from Lahore — keeping teams, delivery and client commitments on track across every engagement.",
       photo: "/assets/team/haris-javed.jpg",
       position: "center 20%",
@@ -695,6 +695,17 @@ export const team = {
       location: "",
       group: "Finance" as const,
       tags: ["Finance", "Accounts"],
+    },
+    {
+      name: "Abhinandan",
+      role: "Marketing Head",
+      bio: "Events, enterprise campaigns, and the public surface for Spark Technologies.",
+      photo: "/assets/team/abhinandan.png",
+      position: "center top",
+      scale: 1.28,
+      location: "Dubai",
+      group: "Design & Marketing" as const,
+      tags: ["Marketing", "Brand"],
     },
     {
       name: "Faraz Majeed",
@@ -717,7 +728,7 @@ export const team = {
       tags: ["Sales", "Business Development"],
     },
     {
-      name: "Rahman Khan",
+      name: "Abdul Rahman",
       role: "Business Development",
       bio: "Opens conversations with new clients and qualifies opportunities so every engagement starts with clear goals.",
       photo: "/assets/team/abdul-rahman.jpg",
